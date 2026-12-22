@@ -11,8 +11,5 @@ Accountant from Mansoura, Egypt, focused on ERP systems and finance.
 - CMA
 - financial reporting
 
-## Tools
-Odoo 19 · Excel · n8n
-
 ## Contact
 [LinkedIn](https://linkedin.com/in/fathi-salama-93a138262)
