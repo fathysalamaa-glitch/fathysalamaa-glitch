@@ -9,7 +9,7 @@ Accountant from Mansoura, Egypt, focused on ERP systems and finance.
 
 ## Currently learning
 - CMA
-- Cash flow analysis and financial reporting
+- financial reporting
 
 ## Tools
 Odoo 19 · Excel · n8n
