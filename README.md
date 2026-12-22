@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Fathi Salama
 
-<!--
-**fathysalamaa-glitch/fathysalamaa-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Accountant from Mansoura, Egypt, focused on ERP systems and finance.
 
-Here are some ideas to get you started:
+## What I do
+- Bank reconciliations, AR/AP matching and period closing
+- Odoo 19 customization for accounting and operations
+- Courier payroll workflows in Odoo Studio
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently learning
+- CMA
+- Cash flow analysis and financial reporting
+
+## Tools
+Odoo 19 · Excel · n8n
+
+## Contact
+[LinkedIn](https://linkedin.com/in/fathi-salama-93a138262)
